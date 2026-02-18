@@ -1,0 +1,138 @@
+
+header{
+    background-image: url(https://th.bing.com/th/id/R.e669280b0176e1fa356cd6f32814e6e2?rik=E1PkLctZnKrzIw&riu=http%3a%2f%2fwww.pasajesaereos.app%2fblog%2fwp-content%2fuploads%2f2023%2f11%2favion-1024x576.jpg&ehk=gbFoL1vPRJlv81Gmqv15P2xaz28MBeFevOpQl5ORCOk%3d&risl=&pid=ImgRaw&r=0);
+    background-size: cover;       /* hace que la imagen cubra todo el espacio */
+    background-position: center;  /* centra la imagen */
+    height: 50vh;                /* vh = alto de la ventana, ocupa toda la pantalla */
+    width: 100%;
+}
+ul{
+    flex: 1 1 calc(33.33% - 40px);
+    gap: 10px;
+}
+a{
+    color: white;
+}
+h1{
+    text-align: center;
+    text-decoration: solid;
+    font-family: roboto;
+    color: rgb(44,199, 147);
+}
+#encabezado{
+    text-decoration: double;
+    text-align: center;
+    font-family: roboto;
+    font-size: 25px;
+    font-weight: 500;
+    color: rgb(44, 199, 147);
+}
+main {
+    display: flex;
+    flex-wrap: wrap;   /* permite que los cuadros salten a la siguiente fila */
+    justify-content: center; /* opcional: centra los cuadros */
+    background-color: gray;
+}
+
+.cuadro {
+    flex: 1 1 calc(33.33% - 40px); /* 3 por fila, restando márgenes */
+    max-width: 400px;              /* opcional, límite máximo */
+    height: 400px;
+    margin: 20px;
+    border: 2px solid #000;
+    background-color: #f2f2f2;
+    text-align: center;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center;
+}
+
+.titulo{
+    text-align: center;
+    font-family: roboto;
+    font-weight: 500px;
+}
+
+#argentina{
+    background-image: url(https://cdn.pixabay.com/photo/2014/10/30/00/15/buenos-aires-508790_1280.jpg);
+}
+#argentina_t{
+    color: rgb(0, 184, 255);
+}
+#arg_p{    
+    color: rgb(14, 132, 179);  
+}
+#australia{
+    background-image: url(https://th.bing.com/th/id/R.ad45553881f740744d07b51b656cfde1?rik=gD1K3czekaYJuA&pid=ImgRaw&r=0);
+}
+#aus_t{
+    color: blue;
+}
+#alemania{
+    background-image: url(https://a.cdn-hotels.com/gdcs/production108/d1041/b8f174e0-58ef-11e8-b0ec-0242ac11000c.jpg?impolicy=fcrop&w=1600&h=1066&q=medium);
+}
+#ale_t{
+    color: black;
+}
+#brasil{
+    background-image: url(https://blog.rentcars.com/wp-content/uploads/2019/10/things-to-do-rio-de-janeiro-1.jpg);
+}
+#bra_t{
+    color: darkgreen;
+}
+#egipto{
+    background-image: url(https://cdn.pixabay.com/photo/2020/09/19/14/38/landscape-5584652_1280.jpg);
+}
+#egi_t{
+    color: black;
+}
+#españa{
+    background-image: url(https://wallpapercave.com/wp/wp13659031.jpg);
+}
+#esp_t{
+    color: red;
+}
+#usa{
+    background-image: url(https://www.voyanyc.com/wp-content/uploads/2015/04/New-York-Pass.jpg);
+}
+#usa_t{
+    color: red;
+}
+#francia{
+    background-image: url(https://th.bing.com/th/id/R.719f740d63b09822a9411fb8916704a1?rik=%2f5L1vDZcy7cSxA&pid=ImgRaw&r=0);
+}
+#fra_t{
+    color: red;
+}
+#italia{
+    background-image: url(https://viajes.nationalgeographic.com.es/medio/2019/01/18/coliseo-roma_2e567462_1500x1081.jpg);
+}
+#ita_t{
+    color: white;
+}
+#japon{
+    background-image: url(https://img.freepik.com/fotos-premium/chureito-pagoda-and-fuji-mountain-at-sunset-in-japan-generated-by-ai_982893-230.jpg);
+}
+#jap_t{
+    color: red;
+}
+#mar{
+    background-image: url(https://wallpaperaccess.com/full/1327472.jpg);
+}
+#mar_t{
+    color: rgb(143, 34, 34);
+}
+#per{
+    background-image: url(https://th.bing.com/th/id/R.aa73ff2422e046adb8ad9a656d00dc5c?rik=1GxlimUV5ASEPA&riu=http%3a%2f%2f2.bp.blogspot.com%2f-b8wNcZE4O1E%2fUS_QesO3lkI%2fAAAAAAAAK_o%2fOdRmA1fLRwk%2fs1600%2fMachu_Picchu1.jpg&ehk=DvtoKYxjFPc%2bkdlks0DvwAADhP2p%2bFRhclyKiyEGcwI%3d&risl=&pid=ImgRaw&r=0);
+}
+#per_t{
+    color: red;
+}
+footer{ 
+    background-color: gray;
+}
+#fin{
+    font-family: roboto;
+    font-weight: 500px;
+}
