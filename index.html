@@ -1,120 +1,163 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Paises del mundo</title>
-    <link rel="stylesheet" href="css/Untitled-1.css">
+    <title>Países del mundo</title>
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/Untitled-1.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li>
-                    <a href="index.html">HOME</a>
-                </li>
-                <li>
-                    <a href="page/destinos.html">
-                        Destinos
-                    </a>
-                </li>
-                <li>
-                    <a href="page/nosotros.html">Sobre nosotros</a>
 
-                </li>
-            </ul>
+    <nav class="barra_nav">
+        <ul class="lista_nav">
+            <li class="item_nav"><a href="index.html" class="link_nav">HOME</a></li>
+            <li class="item_nav"><a href="page/destinos.html" class="link_nav">Destinos</a></li>
+            <li class="item_nav"><a href="page/nosotros.html" class="link_nav">Sobre nosotros</a></li>
+        </ul>
+    </nav>
 
-        </nav>
-        <h1> informacion para viajes </h1>
-        <p id="encabezado">En este sitio encontraras todo la informacion necesaria para poder ayudarte a elegir a donde viajar</p>
-        
+    <header class="encabezado_web">
+        <h1 class="titulo_web">Información para viajes</h1>
+        <p class="texto_web">En este sitio encontrarás toda la información necesaria para ayudarte a elegir a dónde viajar</p>
     </header>
 
+    <main class="seccion_principal">
+        <div class="grilla_paises">
+            
+            <div class="cuadro" id="argentina">
+                <div class="info_pais">
+                    <h2 class="titulo_pais">Argentina</h2>
+                    <p class="texto_pais">El famoso país del tango y del asado, un destino lleno de naturaleza, ciudades y buena comida.</p>
+                    <a href="page/argentina.html" class="boton_pais">Más info</a>
+                </div>
+            </div>
 
-    <main>
-        <div id="argentina" class="cuadro">
-            <h2 id="argentina_t" class="titulo">Argentina</h2>
-            <p id="arg_p" class="titulo">El famoso pais del tango y del asado, un buen destino lleno de naturaleza, ciudades y buena comida.</p>
-            <a href="page/argentina.html">Mas info aca</a>
+            <div class="cuadro" id="australia">
+                <div class="info_pais">
+                    <h2 class="titulo_pais">Australia</h2>
+                    <p class="texto_pais">Un continente de contrastes: ciudades vibrantes, playas vírgenes y maravillas naturales.</p>
+                    <a href="page/australia.html" class="boton_pais">Más info</a>
+                </div>
+            </div>
+
+            <div class="cuadro" id="alemania">
+                <div class="info_pais">
+                    <h2 class="titulo_pais">Alemania</h2>
+                    <p class="texto_pais">El equilibrio perfecto entre ciudades cosmopolitas, bosques profundos y tradiciones milenarias.</p>
+                    <a href="page/alemania.html" class="boton_pais">Más info</a>
+                </div>
+            </div>
+
+            <div class="cuadro" id="brasil">
+                <div class="info_pais">
+                    <h2 class="titulo_pais">Brasil</h2>
+                    <p class="texto_pais">El gigante del ritmo y la alegría, hogar de la Amazonia y playas paradisíacas.</p>
+                    <a href="page/brasil.html" class="boton_pais">Más info</a>
+                </div>
+            </div>
+
+            <div class="cuadro" id="egipto">
+                <div class="info_pais">
+                    <h2 class="titulo_pais">Egipto</h2>
+                    <p class="texto_pais">La cuna de la civilización, donde las imponentes pirámides y el río Nilo guardan secretos.</p>
+                    <a href="page/egipto.html" class="boton_pais">Más info</a>
+                </div>
+            </div>
+
+            <div class="cuadro" id="espana">
+                <div class="info_pais">
+                    <h2 class="titulo_pais">España</h2>
+                    <p class="texto_pais">Un mosaico de culturas, fiestas vibrantes y playas doradas bajo el sol del Mediterráneo.</p>
+                    <a href="./page/españa.html">mas info aca</a>
+                </div>
+            </div>
+            
+            <div class="cuadro" id="usa">
+                <div class="info_pais">
+                    <h2 class="titulo_pais">Estados Unidos</h2>
+                    <p class="texto_pais">Tierra de contrastes infinitos, desde rascacielos hasta la inmensidad de sus parques.</p>
+                    <a href="./page/usa.html">mas info aca</a>
+                </div>
+            </div>
+
+            <div class="cuadro" id="francia">
+                <div class="info_pais">
+                    <h2 class="titulo_pais">Francia</h2>
+                    <p class="texto_pais">El epicentro del romance, la moda y la sofisticación, de París a los viñedos de Burdeos.</p>
+                    <a href="./page/francia.html" class="boton_pais">Más info</a>
+                </div>
+            </div>
+
+            <div class="cuadro" id="italia">
+                <div class="info_pais">
+                    <h2 class="titulo_pais">Italia</h2>
+                    <p class="texto_pais">El museo al aire libre más grande del mundo, donde cada rincón respira arte e historia.</p>
+                    <a href="./page/italia.html" class="boton_pais">Más info</a>
+                </div>
+            </div>
+
+            <div class="cuadro" id="japon">
+                <div class="info_pais">
+                    <h2 class="titulo_pais">Japón</h2>
+                    <p class="texto_pais">Un viaje fascinante donde las tradiciones milenarias conviven con la tecnología futurista.</p>
+                    <a href="./page/japon.html" class="boton_pais">Más info</a>
+                </div>
+            </div>
+
+            <div class="cuadro" id="marruecos">
+                <div class="info_pais">
+                    <h2 class="titulo_pais">Marruecos</h2>
+                    <p class="texto_pais">Un festín para los sentidos entre mercados de especias, dunas doradas y palacios.</p>
+                    <a href="./page/marruecos.html" class="boton_pais">Más info</a>
+                </div>
+            </div>
+
+            <div class="cuadro" id="peru">
+                <div class="info_pais">
+                    <h2 class="titulo_pais">Perú</h2>
+                    <p class="texto_pais">El corazón del imperio Inca, donde Machu Picchu aguarda entre montañas sagradas.</p>
+                    <a href="./page/peru.html" class="boton_pais">Más info</a>
+                </div>
+            </div>
+
+            <div class="cuadro" id="mexico">
+                <div class="info_pais">
+                    <h2 class="titulo_pais">México</h2>
+                    <p class="texto_pais">Colores, sabores intensos, playas turquesas y ruinas mayas en un solo lugar.</p>
+                    <a href="./page/mexico.html" class="boton_pais">Más info</a>
+                </div>
+            </div>
+
+            <div class="cuadro" id="grecia">
+                <div class="info_pais">
+                    <h2 class="titulo_pais">Grecia</h2>
+                    <p class="texto_pais">El origen de la mitología, islas blancas y azules bañadas por el mar Egeo.</p>
+                    <a href="./page/grecia.html" class="boton_pais">Más info</a>
+                </div>
+            </div>
+
+            <div class="cuadro" id="tailandia">
+                <div class="info_pais">
+                    <h2 class="titulo_pais">Tailandia</h2>
+                    <p class="texto_pais">El país de las sonrisas: templos dorados, selvas exuberantes y comida callejera única.</p>
+                    <a href="./page/tailandia.html" class="boton_pais">Más info</a>
+                </div>
+            </div>
+
         </div>
-
-        
-        <div id="australia" class="cuadro">
-            <h2 id="aus_t" class="titulo">Australia</h2>
-            <p id="aus_t" class="titulo">Un continente de contrastes: ciudades vibrantes, playas vírgenes y maravillas naturales únicas en el mundo.</p>
-            <a href="./page/australia.html">Mas info aca</a>
-        </div>
-
-        <div id="alemania" class="cuadro">
-            <h2 id="ale_t" class="titulo">Alemania</h2>
-            <p id="ale_t" class="titulo">El equilibrio perfecto entre ciudades cosmopolitas, bosques profundos y tradiciones milenarias.</p>
-            <a href="./page/alemania.html">Mas info aca</a>
-        </div>
-
-        <div id="brasil" class="cuadro">
-            <h2 id="bra_t" class="titulo">Brasil</h2>
-            <p id="bra_t" class="titulo">El gigante del ritmo y la alegría, hogar de la Amazonia, playas paradisíacas y el carnaval más famoso del planeta.</p>
-            <a href="./page/brasil.html">Mas info aca</a>
-        </div>
-
-        <div id="egipto" class="cuadro">
-            <h2 id="egi_t" class="titulo">Egipto</h2>
-            <p id="egi_t" class="titulo">La cuna de la civilización, donde las imponentes pirámides y el río Nilo guardan secretos de cinco mil años.</p>
-        </div>
-
-        <div id="españa" class="cuadro">
-            <h2 id="esp_t" class="titulo">España</h2>
-            <p id="esp_t" class="titulo">Un mosaico de culturas, fiestas vibrantes y playas doradas bajo el cálido sol del Mediterráneo.</p>
-        </div>
- 
-        <div id="usa" class="cuadro">
-            <h2 id="usa_t" class="titulo">Estados Unidos</h2>
-            <p id="usa_t" class="titulo">La tierra de los contrastes infinitos, desde los rascacielos de cristal hasta la inmensidad de sus parques naturales.</p>
-
-        </div>
-
-        <div id="francia" class="cuadro">
-            <h2 id="fra_t" class="titulo">Francia</h2>
-            <p id="fra_t" class="titulo">El epicentro del romance, la moda y la sofisticación, desde las luces de París hasta los viñedos de Burdeos.</p>
-        </div>
-
-        <div id="italia" class="cuadro">
-            <h2 id="ita_t" class="titulo">Italia</h2>
-            <p id="ita_t" class="titulo">El museo al aire libre más grande del mundo, donde cada rincón respira arte, historia y una gastronomía inigualable.</p>
-        </div>
-
-        <div id="japon" class="cuadro">
-            <h2 id="jap_t" class="titulo">japon</h2>
-            <p id="jap_t" class="titulo">Un viaje fascinante donde el respeto por las tradiciones milenarias convive con la tecnología más futurista.</p>
-        </div>
-
-        <div id="mar" class="cuadro">
-            <h2 id="mar_t" class="titulo">Marruecos</h2>
-            <p id="mar_t" class="titulo">Un festín para los sentidos entre mercados de especias, dunas doradas y la arquitectura de sus ciudades imperiales.</p>
-        </div>
-
-        <div id="per" class="cuadro">
-            <h2 id="per_t" class="titulo">Peru</h2>
-            <p id="per_t" class="titulo">El corazón del imperio Inca, donde la ciudadela de Machu Picchu aguarda entre montañas sagradas y nubes.</p>
-        </div>
-
     </main>
 
-    
-    <footer>
-        <h3 id="fin">Todos los derechos reservados ©</h3>
-        <h3 id="fin">Para mas titulormacion comunicate al +54 11 6525-3698</h3>
-        <h3 id="fin">Sobre nosotros: </h3>
-        <p id="fin">Somos apasionados del mundo decididos a simplificar tu próxima aventura. 
-            Nuestra misión es brindarte información clara, precisa e inspiradora sobre 
-            cada rincón del planeta para que tu única preocupación sea disfrutar el viaje.</p>
-
+    <footer class="pie_pagina">
+        <h3 class="titulo_pie">Sobre nosotros:</h3>
+        <p class="texto_pie">Somos apasionados del mundo decididos a simplificar tu próxima aventura. Nuestra misión es brindarte información clara, precisa e inspiradora.</p>
+        <p class="contacto_pie">Comunícate al <strong>+54 11 6525-3698</strong></p>
+        <p class="derechos_pie">Todos los derechos reservados &copy; 2024</p>
     </footer>
 
-    
 </body>
 </html>
